@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css"><script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">
+		Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">
+		Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">
+		Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">
+		YouTube</a></li>
+    </ul> 
+  </nav>
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script><link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+
+
+
+
+
+
+
+
+    <meta charset="UTF-8">
+
+    <title>Lecteur MP3 avec Playlist</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f0f0f0;
+
+            text-align: center;
+
+            padding: 50px;
+
+        }
+
+        #audioPlayer {
+
+            width: 65%;
+
+            margin-bottom: 20px;
+
+        }
+
+        #playlist {
+
+            list-style: none;
+
+            padding: 0;
+
+        }
+
+        #playlist li {
+
+            padding: 5px;
+
+            cursor: pointer;
+
+        }
+
+        #playlist li:hover {
+
+            background-color: #ddd;
+
+        }
+
+        #playlist .current-song {
+
+            background-color: #ccc;
+
+        }
+
+    </style>
+
+
+
+</head>
+
+<body onmousedown="return false" onselectstart="return false">
+
+<script type="text/javascript" src="js/scroller.js"></script>
+
+    <h1>Mon lecteur coder en html MP3 avec Playlist </h1>
+
+	<h2>CTRL + S pour enregistrer la page pour avoir le code sans pub.</h2>
+
+<h2>&nbsp;&nbsp;&nbsp; </h2>
+
+<table border="10" width="100%" bordercolorlight="#FF0000" cellspacing="3" cellpadding="3" bordercolordark="#FFFF00">
+
+	<tr>
+
+		<td align="center"><a href="indexensuivant.html">
+
+		<img border="0" src="indexensuivant.gif" width="850" height="100"></a></td>
+
+		<td align="center"><a href="indexaleatoire.html">
+
+		<img border="0" src="indexaleatoire.gif" width="850" height="100"></a></td>
+
+	</tr>
+
+</table>
+
+    
+<audio id="audioPlayer" controls>
+        <source src="mp3/2Pac_Eminem_The_Notorious_Shogun.mp3" type="audio/mpeg">
+</audio>
+    <ul id="playlist">
+    
+        <li class="current-song" data-src="mp3/2Pac_Eminem_The_Notorious_Shogun.mp3">2Pac_Eminem_The_Notorious_Shogun</li>
+        <li data-src="mp3/2Pac_Fight_Tonight.mp3">2Pac_Fight_Tonight</li>
+        <li data-src="mp3/2Pac_Ivar_The_Boneless.mp3">2Pac_Ivar_The_Boneless</li>
+        <li data-src="mp3/Abba_Gimme_gimme_gimme.mp3">Abba_Gimme_gimme_gimme</li>
+        <li data-src="mp3/ABBA_Super_Trouper.mp3">ABBA_Super_Trouper</li>
+        <li data-src="mp3/Alain_chamfort_Manureva.mp3">Alain_chamfort_Manureva</li>
+        <li data-src="mp3/Allo_Elisa.mp3"> Allo_Elisa </li>
+        <li data-src="mp3/Amanda_Lear_Follow_Me.mp3">Amanda_Lear_Follow_Me</li>
+        <li data-src="mp3/Avenged_Sevenfold_Natural_Born_Killer.mp3">Avenged_Sevenfold_Natural_Born_Killer</li>
+        <li data-src="mp3/Avril_Lavigne_Sk8er_Boi_[mp3clan].mp3">Avril_Lavigne_Sk8er_Boi_[mp3clan]</li>
+        <li data-src="mp3/Axel_Bauer_Zazie_A_ma_place.mp3">Axel_Bauer_Zazie_A_ma_place</li>
+        <li data-src="mp3/Baby_Boy_metal_cover_by_Leo_Moracchioli_feat._Lillian.mp3">Baby_Boy_metal_cover_by_Leo_Moracchioli_feat._Lillian</li>
+        <li data-src="mp3/Baccara_Yes_Sir_Can_Boogie.mp3">Baccara_Yes_Sir_Can_Boogie</li>
+        <li data-src="mp3/Bee.mp3">        Bee        </li>
+        <li data-src="mp3/Beegees_Tragedy.mp3">Beegees_Tragedy</li>
+        <li data-src="mp3/Billy_Joel_Hush.mp3">Billy_Joel_Hush</li>
+        <li data-src="mp3/Boney_M_Born_To_By_Alive..mp3">Boney_M_Born_To_By_Alive.</li>
+        <li data-src="mp3/Boney_M_Ma_Baker.mp3">Boney_M_Ma_Baker</li>
+        <li data-src="mp3/BONNEY_M_DA_DI_COOL.mp3">BONNEY_M_DA_DI_COOL</li>
+        <li data-src="mp3/Britney_Spears_Baby_One_More_Time.mp3">Britney_Spears_Baby_One_More_Time</li>
+        <li data-src="mp3/Britney_Spears_Toxic.mp3">Britney_Spears_Toxic</li>
+        <li data-src="mp3/Bronski_beat_Smalltown_boy.mp3">Bronski_beat_Smalltown_boy</li>
+        <li data-src="mp3/C._Jérome__Cindy.mp3">C._Jérome__Cindy</li>
+        <li data-src="mp3/C._Jérome__Et_tu_danses_avec_lui.mp3">C._Jérome__Et_tu_danses_avec_lui</li>
+        <li data-src="mp3/C._Jérome__Jérôme_c'est_moi.mp3">C._Jérome__Jérôme_c'est_moi</li>
+        <li data-src="mp3/Can_t_Be_Touched_.mp3">Can_t_Be_Touched_</li>
+        <li data-src="mp3/Canon_Reach_into_the_Night_Instrumental_.mp3">Canon_Reach_into_the_Night_Instrumental_</li>
+        <li data-src="mp3/Celine_Dion_Ave_Maria.mp3">Celine_Dion_Ave_Maria</li>
+        <li data-src="mp3/Celine_Dion_Dans_un_autre_monde.mp3">Celine_Dion_Dans_un_autre_monde</li>
+        <li data-src="mp3/Celine_Dion_I_m_alive.mp3">Celine_Dion_I_m_alive</li>
+        <li data-src="mp3/Celine_Dion_J_irai_Ou_Tu_Iras_Duo_Jean_Jacques_Goldman.mp3">Celine_Dion_J_irai_Ou_Tu_Iras_Duo_Jean_Jacques_Goldman</li>
+        <li data-src="mp3/Christophe_Aline.mp3">Christophe_Aline</li>
+        <li data-src="mp3/Claude_Francois_Eloise.mp3">Claude_Francois_Eloise</li>
+        <li data-src="mp3/Claude_Francois_J_attendrai.mp3">Claude_Francois_J_attendrai</li>
+        <li data-src="mp3/Claude_Michel_Schönberg_Le_Premier_Pas.mp3">Claude_Michel_Schönberg_Le_Premier_Pas</li>
+        <li data-src="mp3/Dance_Monkey_metal_cover_by_Leo_Moracchioli_feat._Rabea_Hannah.mp3">Dance_Monkey_metal_cover_by_Leo_Moracchioli_feat._Rabea_Hannah</li>
+        <li data-src="mp3/Daniel_balavoine_Mon_fils_ma_bataille.mp3">Daniel_balavoine_Mon_fils_ma_bataille</li>
+        <li data-src="mp3/Daniel_balavoine_Vivre_ou_survivre.mp3">Daniel_balavoine_Vivre_ou_survivre</li>
+        <li data-src="mp3/Daniel_Lavoie_avec_Patrick_Fiori_Garou_Belle.mp3">Daniel_Lavoie_avec_Patrick_Fiori_Garou_Belle</li>
+        <li data-src="mp3/Dave_Vanina_Runaway.mp3">Dave_Vanina_Runaway</li>
+        <li data-src="mp3/Deep_Purple_Child_In_Time.mp3">Deep_Purple_Child_In_Time</li>
+        <li data-src="mp3/Demi_Lovato_Heart_Attack_Rock.mp3">Demi_Lovato_Heart_Attack_Rock</li>
+        <li data-src="mp3/Demis_roussos_Quand_je_t_aime.mp3">Demis_roussos_Quand_je_t_aime</li>
+        <li data-src="mp3/Diamond_Heart.mp3">Diamond_Heart</li>
+        <li data-src="mp3/Diamond_Heart_Loki_80s_feat_DJ_Netmix.mp3">Diamond_Heart_Loki_80s_feat_DJ_Netmix</li>
+        <li data-src="mp3/Divers.mp3">     Divers     </li>
+        <li data-src="mp3/Eagles_Hotel_California.mp3">Eagles_Hotel_California</li>
+        <li data-src="mp3/Edith_Piaf_l_Hymne_A_l_Amour.mp3">Edith_Piaf_l_Hymne_A_l_Amour</li>
+        <li data-src="mp3/Edith_Piaf_Non_Je_Ne_Regrette_Rien.mp3">Edith_Piaf_Non_Je_Ne_Regrette_Rien</li>
+        <li data-src="mp3/Elvis_Presley_Burning_Love.mp3">Elvis_Presley_Burning_Love</li>
+        <li data-src="mp3/Elvis_Presley_It_s_Now_Or_Never.mp3">Elvis_Presley_It_s_Now_Or_Never</li>
+        <li data-src="mp3/Eminem_2Pac_Lowkey_Bishop_Heahmund.mp3">Eminem_2Pac_Lowkey_Bishop_Heahmund</li>
+        <li data-src="mp3/Eminem_DMX_2Pac_God_Of_War.mp3">Eminem_DMX_2Pac_God_Of_War</li>
+        <li data-src="mp3/Eminem_No_Love_Feat_Lil_Wayne.mp3">Eminem_No_Love_Feat_Lil_Wayne</li>
+        <li data-src="mp3/Eminem_Not_Afraid.mp3">Eminem_Not_Afraid</li>
+        <li data-src="mp3/Eminem_The_Way_I_Am.mp3">Eminem_The_Way_I_Am</li>
+        <li data-src="mp3/Europe_The_Final_Countdown.mp3">Europe_The_Final_Countdown</li>
+        <li data-src="mp3/Eurythmics_Sweet_Dreams.mp3">Eurythmics_Sweet_Dreams</li>
+        <li data-src="mp3/Evanescence_Bring_Me_To_Life.mp3">Evanescence_Bring_Me_To_Life</li>
+        <li data-src="mp3/Eve_Angeli_Avant_De_Partir.mp3">Eve_Angeli_Avant_De_Partir</li>
+        <li data-src="mp3/Eve_Angeli_Felicita_Version_Italienne_.mp3">Eve_Angeli_Felicita_Version_Italienne_</li>
+        <li data-src="mp3/Falling_In_Reverse_Popular_Monster.mp3">Falling_In_Reverse_Popular_Monster</li>
+        <li data-src="mp3/Fatal_Bazooka_Fous_Ta_Cagoule.mp3">Fatal_Bazooka_Fous_Ta_Cagoule</li>
+        <li data-src="mp3/Felix_gray_La_gitane.mp3">Felix_gray_La_gitane</li>
+        <li data-src="mp3/France_gall_Ella,_elle_l_a.mp3">France_gall_Ella,_elle_l_a</li>
+        <li data-src="mp3/France_gall_Evidemment.mp3">France_gall_Evidemment</li>
+        <li data-src="mp3/France_gall_Il_jouait_du_piano_debout.mp3">France_gall_Il_jouait_du_piano_debout</li>
+        <li data-src="mp3/Francis_cabrel_Je_l_aime_à_mourir.mp3">Francis_cabrel_Je_l_aime_à_mourir</li>
+        <li data-src="mp3/Francis_cabrel_L_encre_de_tes_yeux.mp3">Francis_cabrel_L_encre_de_tes_yeux</li>
+        <li data-src="mp3/Future_Remix_98.mp3">Future_Remix_98</li>
+        <li data-src="mp3/Gala_Freed_From_Desire.mp3">Gala_Freed_From_Desire</li>
+        <li data-src="mp3/Gerard_blanchard_Rock_amadour.mp3">Gerard_blanchard_Rock_amadour</li>
+        <li data-src="mp3/Gerard_Lenorman_La_Ballade_Des_Gens_Heureux.mp3">Gerard_Lenorman_La_Ballade_Des_Gens_Heureux</li>
+        <li data-src="mp3/Gerard_Lenorman_Michele.mp3">Gerard_Lenorman_Michele</li>
+        <li data-src="mp3/Gilbert_Becaud_Et_Maintenant.mp3">Gilbert_Becaud_Et_Maintenant</li>
+        <li data-src="mp3/Gloria_Gaynor_I_Will_Survive.mp3">Gloria_Gaynor_I_Will_Survive</li>
+        <li data-src="mp3/Gold_Laissez_nous_chanter.mp3">Gold_Laissez_nous_chanter</li>
+        <li data-src="mp3/Gold_Plus_pres_des_etoiles.mp3">Gold_Plus_pres_des_etoiles</li>
+        <li data-src="mp3/Graffiti_Project_Aline.mp3">Graffiti_Project_Aline</li>
+        <li data-src="mp3/Guru_Josh_Project_Infinity_2008.mp3">Guru_Josh_Project_Infinity_2008</li>
+        <li data-src="mp3/HappyXmaswarIsOver.mp3">HappyXmaswarIsOver</li>
+        <li data-src="mp3/henry_jackman_big_daddy_kills.mp3">henry_jackman_big_daddy_kills</li>
+        <li data-src="mp3/Herve_Vilard_Capri_C_Est_Fini.mp3">Herve_Vilard_Capri_C_Est_Fini</li>
+        <li data-src="mp3/Herve_Vilard_La_plage_aux_romantiques.mp3">.mp3">Herve_Vilard_La_plage_aux_romantiques</li>
+        <li data-src="mp3/Hot_Butter_Pop_Corn.mp3">Hot_Butter_Pop_Corn</li>
+        <li data-src="mp3/Indochine_L_aventurier.mp3">Indochine_L_aventurier</li>
+        <li data-src="mp3/Into_The_Night_Full_Original_Theme_(192kbit_AAC).m4aInto_The_Night_Full_Original_Theme_(192kbit_AAC).m4a</li>
+        <li data-src="mp3/Iron_Maiden_22_Acacia_Avenue.mp3">Iron_Maiden_22_Acacia_Avenue</li>
+        <li data-src="mp3/Iron_Maiden_Children_Of_The_Damned.mp3">Iron_Maiden_Children_Of_The_Damned</li>
+        <li data-src="mp3/Iron_Maiden_Hallowed_Be_Thy_Name.mp3">Iron_Maiden_Hallowed_Be_Thy_Name</li>
+        <li data-src="mp3/Iron_Maiden_Run_To_The_Hills.mp3">Iron_Maiden_Run_To_The_Hills</li>
+        <li data-src="mp3/Iron_Maiden_The_Number_Of_The_Beast.mp3">Iron_Maiden_The_Number_Of_The_Beast</li>
+        <li data-src="mp3/Iron_Maiden_The_Prisoner.mp3">Iron_Maiden_The_Prisoner</li>
+        <li data-src="mp3/Isabelle_Boulay_Parle_Moi.mp3">Isabelle_Boulay_Parle_Moi</li>
+        <li data-src="mp3/Ixxel_Drop_the_Beat.mp3">Ixxel_Drop_the_Beat</li>
+        <li data-src="mp3/James_Fitzpatrick,.mp3">James_Fitzpatrick,</li>
+        <li data-src="mp3/Jean_François_Michael_Adieu_Jolie_Candy.mp3">Jean_François_Michael_Adieu_Jolie_Candy</li>
+        <li data-src="mp3/Jean_jacques_lafont_Le_geant_de_papier.mp3">Jean_jacques_lafont_Le_geant_de_papier</li>
+        <li data-src="mp3/Jean_luc_lahaye_Femme_que_j_aime.mp3">Jean_luc_lahaye_Femme_que_j_aime</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Equinoxe_3.mp3">Jean_Michel_Jarre_Equinoxe_3</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Equinoxe_4.mp3">Jean_Michel_Jarre_Equinoxe_4</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Equinoxe_5.mp3">Jean_Michel_Jarre_Equinoxe_5</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Les_Chants_Magnetiques_2.mp3">Jean_Michel_Jarre_Les_Chants_Magnetiques_2</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Oxygene_4.mp3">Jean_Michel_Jarre_Oxygene_4</li>
+        <li data-src="mp3/Jean_Michel_Jarre_Oxygene_Part_4.mp3">Jean_Michel_Jarre_Oxygene_Part_4</li>
+        <li data-src="mp3/Jean_pierre_francois_Je_te_survivrai.mp3">Jean_pierre_francois_Je_te_survivrai</li>
+        <li data-src="mp3/Jean_schultheis_Confidence_pour_confidences.mp3">Jean_schultheis_Confidence_pour_confidences</li>
+        <li data-src="mp3/Jeane_Manson_Avant_De_Nous_Dire_Adieu.mp3">Jeane_Manson_Avant_De_Nous_Dire_Adieu</li>
+        <li data-src="mp3/Jeane_Manson_Faisons_l_amour_avant_de_nous_dire_adieu.mp3">Jeane_Manson_Faisons_l_amour_avant_de_nous_dire_adieu</li>
+        <li data-src="mp3/Jeanne_mas_En_rouge_et_noir.mp3">Jeanne_mas_En_rouge_et_noir</li>
+        <li data-src="mp3/Jeanne_mas_Johnny_johnny.mp3">Jeanne_mas_Johnny_johnny</li>
+        <li data-src="mp3/Jeanne_mas_Toute_premiere_fois.mp3">Jeanne_mas_Toute_premiere_fois</li>
+        <li data-src="mp3/Jermaine_Jackson_Pia_Zadora_When_The_Rain_Begins_To_Fall.mp3">Jermaine_Jackson_Pia_Zadora_When_The_Rain_Begins_To_Fall</li>
+        <li data-src="mp3/Joe_Dassin_Dans_Les_Yeux_D_Emilie.mp3">Joe_Dassin_Dans_Les_Yeux_D_Emilie</li>
+        <li data-src="mp3/Joe_Dassin_L_Amerique.mp3">Joe_Dassin_L_Amerique</li>
+        <li data-src="mp3/Joe_Dassin_Le_Chemin_De_Papa.mp3">Joe_Dassin_Le_Chemin_De_Papa</li>
+        <li data-src="mp3/Joe_Dassin_Siffler_Sur_La_Colline.mp3">Joe_Dassin_Siffler_Sur_La_Colline</li>
+        <li data-src="mp3/Johnny_Halliday_Elle_est_terrible.mp3">Johnny_Halliday_Elle_est_terrible</li>
+        <li data-src="mp3/Johnny_hallyday_carmel_J_oublierai_ton_nom.mp3">Johnny_hallyday_carmel_J_oublierai_ton_nom</li>
+        <li data-src="mp3/Julie_pietri_Eve_leve_toi.mp3">Julie_pietri_Eve_leve_toi</li>
+        <li data-src="mp3/Kajagoogoo_Too_Shy.mp3">Kajagoogoo_Too_Shy</li>
+        <li data-src="mp3/Karen_cheryl_Cheri_cheri.mp3">Karen_cheryl_Cheri_cheri</li>
+        <li data-src="mp3/Karen_cheryl_Les_nouveaux_romantiques.mp3">Karen_cheryl_Les_nouveaux_romantiques</li>
+        <li data-src="mp3/Karen_cheryl_Sing_to_me_mama.mp3">Karen_cheryl_Sing_to_me_mama</li>
+        <li data-src="mp3/Kenza_Farah_Sans_Jamais_Se_Plaindre.mp3">Kenza_Farah_Sans_Jamais_Se_Plaindre</li>
+        <li data-src="mp3/Kim_Wilde_Kids_In_America.mp3">Kim_Wilde_Kids_In_America</li>
+        <li data-src="mp3/l_envie.mp3">    l_envie    </li>
+        <li data-src="mp3/la_scoumoune.mp3">la_scoumoune</li>
+        <li data-src="mp3/Las_Ketchup_The_Ketchup_Song.mp3">Las_Ketchup_The_Ketchup_Song</li>
+        <li data-src="mp3/Last_resort__with_lyrics.mp3">Last_resort__with_lyrics</li>
+        <li data-src="mp3/Laurent_voulzy_Mes_nuits_sans_kim_wilde.mp3">Laurent_voulzy_Mes_nuits_sans_kim_wilde</li>
+        <li data-src="mp3/Laurent_voulzy_Rockollection.mp3">Laurent_voulzy_Rockollection</li>
+        <li data-src="mp3/Le_Penitentier.mp3">Le_Penitentier</li>
+        <li data-src="mp3/lenka_ho_ho.mp3">lenka_ho_ho</li>
+        <li data-src="mp3/Les_etoiles.mp3">Les_etoiles</li>
+        <li data-src="mp3/Les_Poppys_Non,_Non_Rien_N_a_Change.mp3">Les_Poppys_Non,_Non_Rien_N_a_Change</li>
+        <li data-src="mp3/Lettre_À_Helene.mp3">Lettre_À_Helene</li>
+        <li data-src="mp3/Lindsey_Stirling_Crystallize.mp3">Lindsey_Stirling_Crystallize</li>
+        <li data-src="mp3/Lindsey_Stirling_Crystallize_Mashup_Remix_by_Wild_Children.mp3">Lindsey_Stirling_Crystallize_Mashup_Remix_by_Wild_Children</li>
+        <li data-src="mp3/Lindsey_Stirling_Electric_Daisy.mp3">Lindsey_Stirling_Electric_Daisy</li>
+        <li data-src="mp3/Lindsey_Stirling_Elements.mp3">Lindsey_Stirling_Elements</li>
+        <li data-src="mp3/Lindsey_Stirling_Shadows.mp3">Lindsey_Stirling_Shadows</li>
+        <li data-src="mp3/Linkin_Park,_Eminem_Falling_In_Reverse.mp3">Linkin_Park,_Eminem_Falling_In_Reverse</li>
+        <li data-src="mp3/Linkin_Park_Eminem.mp3">Linkin_Park_Eminem</li>
+        <li data-src="mp3/Linkin_Park_Eminem_Evanescence_Breaking_The_Habit.mp3">Linkin_Park_Eminem_Evanescence_Breaking_The_Habit</li>
+        <li data-src="mp3/Linkin_Park_Numb_Qoret.com.mp3">Linkin_Park_Numb_Qoret.com</li>
+        <li data-src="mp3/Luisa_Fernandez_Lay_love_on_you.mp3">Luisa_Fernandez_Lay_love_on_you</li>
+        <li data-src="mp3/Madonna_Hung_Up.mp3">Madonna_Hung_Up</li>
+        <li data-src="mp3/Main_Titles.mp3">Main_Titles</li>
+        <li data-src="mp3/Mama.mp3">       Mama       </li>
+        <li data-src="mp3/Manau_La_Tribu_De_Dana.mp3">Manau_La_Tribu_De_Dana</li>
+        <li data-src="mp3/Marc_lavoine_Elle_a_les_yeux_revolver.mp3">Marc_lavoine_Elle_a_les_yeux_revolver</li>
+        <li data-src="mp3/Marc_lavoine_Pour_une_biguine_avec_toi.mp3">Marc_lavoine_Pour_une_biguine_avec_toi</li>
+        <li data-src="mp3/Marilyn_Manson_Tainted_Love.mp3">Marilyn_Manson_Tainted_Love</li>
+        <li data-src="mp3/Mc_Solaar_Solaar_Pleure.mp3">Mc_Solaar_Solaar_Pleure</li>
+        <li data-src="mp3/Metallica_Nothing_Else_Matters_Official_Music.mp3">Metallica_Nothing_Else_Matters_Official_Music</li>
+        <li data-src="mp3/Michael_Jackson_Billie_Jean.mp3">Michael_Jackson_Billie_Jean</li>
+        <li data-src="mp3/Michael_Sembello_Maniac.mp3">Michael_Sembello_Maniac</li>
+        <li data-src="mp3/Michel_Berger_Celui_Qui_Chante.mp3">Michel_Berger_Celui_Qui_Chante</li>
+        <li data-src="mp3/Michel_Berger_Chanter_Pour_Ceux_Qui_Sont_Loin_De_Chez_Eux.mp3">Michel_Berger_Chanter_Pour_Ceux_Qui_Sont_Loin_De_Chez_Eux</li>
+        <li data-src="mp3/Michel_Berger_La_Groupie_Du_Pianiste.mp3">Michel_Berger_La_Groupie_Du_Pianiste</li>
+        <li data-src="mp3/Michel_Fugain_Fais_Comme_L_oiseau.mp3">Michel_Fugain_Fais_Comme_L_oiseau</li>
+        <li data-src="mp3/michel_polnareff_La_Poupee_Qui_Fait_Non.mp3">michel_polnareff_La_Poupee_Qui_Fait_Non</li>
+        <li data-src="mp3/Michel_Polnareff_Lettre_à_France.mp3">Michel_Polnareff_Lettre_à_France</li>
+        <li data-src="mp3/Michel_Polnareff_Tam_Tam.mp3">Michel_Polnareff_Tam_Tam</li>
+        <li data-src="mp3/Michel_Sardou_Et_mourir_de_plaisir.mp3">Michel_Sardou_Et_mourir_de_plaisir</li>
+        <li data-src="mp3/Michel_Sardou_Etre_une_femme_2010.mp3">Michel_Sardou_Etre_une_femme_2010</li>
+        <li data-src="mp3/Michel_Sardou_J_accuse.mp3">Michel_Sardou_J_accuse</li>
+        <li data-src="mp3/Michel_Sardou_Je_veux_l_epouser_pour_un_soir.mp3">Michel_Sardou_Je_veux_l_epouser_pour_un_soir</li>
+        <li data-src="mp3/Michel_Sardou_L_aigle_noir.mp3">Michel_Sardou_L_aigle_noir</li>
+        <li data-src="mp3/Michel_Sardou_La_FRANCE.mp3">Michel_Sardou_La_FRANCE</li>
+        <li data-src="mp3/Michel_Sardou_La_vieille.mp3">Michel_Sardou_La_vieille</li>
+        <li data-src="mp3/Michel_Sardou_Le_cure.mp3">Michel_Sardou_Le_cure</li>
+        <li data-src="mp3/Michel_Sardou_Le_surveillant_general.mp3">Michel_Sardou_Le_surveillant_general</li>
+        <li data-src="mp3/Michel_Sardou_Les_lacs_du_Connemara.mp3">Michel_Sardou_Les_lacs_du_Connemara</li>
+        <li data-src="mp3/Michel_Sardou_Les_yeux_d_un_animal.mp3">Michel_Sardou_Les_yeux_d_un_animal</li>
+        <li data-src="mp3/Michel_Sardou_Marie_Jeanne.mp3">Michel_Sardou_Marie_Jeanne</li>
+        <li data-src="mp3/Michel_sardou_Musulmanes.mp3">Michel_sardou_Musulmanes</li>
+        <li data-src="mp3/Mike_Brant_Laisse_moi_t_aimer.mp3">Mike_Brant_Laisse_moi_t_aimer</li>
+        <li data-src="mp3/Mike_Brant_Rien_Qu_Une_Larme.mp3">Mike_Brant_Rien_Qu_Une_Larme</li>
+        <li data-src="mp3/Mini_World.mp3"> Mini_World </li>
+        <li data-src="mp3/Mort_Shuman_Papa_Tango_Charly.mp3">Mort_Shuman_Papa_Tango_Charly</li>
+        <li data-src="mp3/Mory_Kante_Yeke_Yeke.mp3">Mory_Kante_Yeke_Yeke</li>
+        <li data-src="mp3/Musical_Youth_Pass_The_Dutchie.mp3">Musical_Youth_Pass_The_Dutchie</li>
+        <li data-src="mp3/Musique_01.mp3"> Musique_01 </li>
+        <li data-src="mp3/Mylene_farmer_Libertine.mp3">Mylene_farmer_Libertine</li>
+        <li data-src="mp3/Mylene_Farmer_Pourvu_Qu_elles_Soient_Douces.mp3">Mylene_Farmer_Pourvu_Qu_elles_Soient_Douces</li>
+        <li data-src="mp3/Mylene_farmer_Sans_contrefacon.mp3">Mylene_farmer_Sans_contrefacon</li>
+        <li data-src="mp3/Nightwish_Last_Ride_Of_The_Day.mp3">Nightwish_Last_Ride_Of_The_Day</li>
+        <li data-src="mp3/Nightwish_The_Phantom_Of_The_Opera_feat._Floor_Jansen_Henk_Poort_Live.mp3">Nightwish_The_Phantom_Of_The_Opera_feat._Floor_Jansen_Henk_Poort_Live</li>
+        <li data-src="mp3/Nina_Hagen_african_reaggae.mp3">Nina_Hagen_african_reaggae</li>
+        <li data-src="mp3/Nina_Hagen_Band_Wau_Wau.mp3">Nina_Hagen_Band_Wau_Wau</li>
+        <li data-src="mp3/Nina_Hagen_My_Way.mp3">Nina_Hagen_My_Way</li>
+        <li data-src="mp3/Nina_Hagen_Naturträne.mp3">Nina_Hagen_Naturträne</li>
+        <li data-src="mp3/Nina_Hagen_New_York,_New_York.mp3">Nina_Hagen_New_York,_New_York</li>
+        <li data-src="mp3/ok.mp3">         ok         </li>
+        <li data-src="mp3/Patricia_Kaas_Mademoiselle_Chante_Le_Blues.mp3">Patricia_Kaas_Mademoiselle_Chante_Le_Blues</li>
+        <li data-src="mp3/Patricia_kaas_Mon_mec_à_moi.mp3">Patricia_kaas_Mon_mec_à_moi</li>
+        <li data-src="mp3/Patricia_kaas_Quand_jimmy_dit.mp3">Patricia_kaas_Quand_jimmy_dit</li>
+        <li data-src="mp3/Paul_London_Ti_Amo.mp3">Paul_London_Ti_Amo</li>
+        <li data-src="mp3/peefiHCxFJJn.128.mp3">peefiHCxFJJn.128</li>
+        <li data-src="mp3/Petula_Clark_Downtown.mp3">Petula_Clark_Downtown</li>
+        <li data-src="mp3/Phil_barney_Un_enfant_de_toi.mp3">Phil_barney_Un_enfant_de_toi</li>
+        <li data-src="mp3/Philippe_cataldo_Les_divas_du_dancing.mp3">Philippe_cataldo_Les_divas_du_dancing</li>
+        <li data-src="mp3/Pierre_bachelet_Elle_est_d_ailleurs.mp3">Pierre_bachelet_Elle_est_d_ailleurs</li>
+        <li data-src="mp3/Piste_2.mp3">    Piste_2    </li>
+        <li data-src="mp3/Popcorn_song_goes_metal.mp3">Popcorn_song_goes_metal</li>
+        <li data-src="mp3/Poppy_s_Non_Non_Rien_N_a_Change.mp3">Poppy_s_Non_Non_Rien_N_a_Change</li>
+        <li data-src="mp3/Queen_Bicycle_Race.mp3">Queen_Bicycle_Race</li>
+        <li data-src="mp3/queen_body_language.mp3">queen_body_language</li>
+        <li data-src="mp3/Queen_Bohemian_Rhapsody.mp3">Queen_Bohemian_Rhapsody</li>
+        <li data-src="mp3/Queen_Dead_On_Time.mp3">Queen_Dead_On_Time</li>
+        <li data-src="mp3/Queen_Don_t_Stop_Me_Now.mp3">Queen_Don_t_Stop_Me_Now</li>
+        <li data-src="mp3/Queen_Dreamer_s_Ball.mp3">Queen_Dreamer_s_Ball</li>
+        <li data-src="mp3/Queen_Fat_Bottomed_Girls.mp3">Queen_Fat_Bottomed_Girls</li>
+        <li data-src="mp3/Queen_Fun_It.mp3">Queen_Fun_It</li>
+        <li data-src="mp3/Queen_If_You_Can_t_Beat_Them.mp3">Queen_If_You_Can_t_Beat_Them</li>
+        <li data-src="mp3/Queen_In_Only_Seven_Days.mp3">Queen_In_Only_Seven_Days</li>
+        <li data-src="mp3/Queen_Jealousy.mp3">Queen_Jealousy</li>
+        <li data-src="mp3/Queen_Leaving_Home_Ain_t_Easy.mp3">Queen_Leaving_Home_Ain_t_Easy</li>
+        <li data-src="mp3/Queen_Let_Me_Entertain_You.mp3">Queen_Let_Me_Entertain_You</li>
+        <li data-src="mp3/Queen_More_Of_That_Jazz.mp3">Queen_More_Of_That_Jazz</li>
+        <li data-src="mp3/Queen_Mustapha.mp3">Queen_Mustapha</li>
+        <li data-src="mp3/Ramin_Djawadi_Main_Titles.mp3">Ramin_Djawadi_Main_Titles</li>
+        <li data-src="mp3/Renan_Luce_La_Lettre.mp3">Renan_Luce_La_Lettre</li>
+        <li data-src="mp3/rezzer.mp3">     rezzer     </li>
+        <li data-src="mp3/Richard_Clayderman_Ballade_Pour_Adeline.mp3">Richard_Clayderman_Ballade_Pour_Adeline</li>
+        <li data-src="mp3/Richard_Clayderman_Couleur_Tendresse_Couleur_Tendresse.mp3">Richard_Clayderman_Couleur_Tendresse_Couleur_Tendresse</li>
+        <li data-src="mp3/Richard_gotainer_Primitif.mp3">Richard_gotainer_Primitif</li>
+        <li data-src="mp3/Rita_mitsouko_C_est_comme_ça.mp3">Rita_mitsouko_C_est_comme_ça</li>
+        <li data-src="mp3/Rita_mitsouko_Marcia_baïla.mp3">Rita_mitsouko_Marcia_baïla</li>
+        <li data-src="mp3/RiveR_RiveR_Solo_djlist.net.mp3">RiveR_RiveR_Solo_djlist.net</li>
+        <li data-src="mp3/Robert_Miles_Children.mp3">Robert_Miles_Children</li>
+        <li data-src="mp3/Rose_Laurens_Africa.mp3">Rose_Laurens_Africa</li>
+        <li data-src="mp3/Rose_laurens_Mamy_yoko.mp3">Rose_laurens_Mamy_yoko</li>
+        <li data-src="mp3/Roy_Orbison_Oh,_Pretty_Woman.mp3">Roy_Orbison_Oh,_Pretty_Woman</li>
+        <li data-src="mp3/Safri_Duo_Played_A_Live.mp3">Safri_Duo_Played_A_Live</li>
+        <li data-src="mp3/Shakira_Whenever,_Wherever.mp3">Shakira_Whenever,_Wherever</li>
+        <li data-src="mp3/Sheet_Music_Boss_Rush_E.mp3">Sheet_Music_Boss_Rush_E</li>
+        <li data-src="mp3/Skyfall.mp3">    Skyfall    </li>
+        <li data-src="mp3/Sonny_Cher_I_Got_You_Babe.mp3">Sonny_Cher_I_Got_You_Babe</li>
+        <li data-src="mp3/system_of_a_down_byob.mp3">system_of_a_down_byob</li>
+        <li data-src="mp3/system_of_a_down_lost_in_hollywood.mp3">system_of_a_down_lost_in_hollywood</li>
+        <li data-src="mp3/system_of_a_down_question.mp3">system_of_a_down_question</li>
+        <li data-src="mp3/system_of_a_down_revenga.mp3">system_of_a_down_revenga</li>
+        <li data-src="mp3/system_of_a_down_soldier_side_intro.mp3">system_of_a_down_soldier_side_intro</li>
+        <li data-src="mp3/system_of_a_down_violent_pornography.mp3">system_of_a_down_violent_pornography</li>
+        <li data-src="mp3/T.A.T.U._ALL_ABOUT_US.mp3">T.A.T.U._ALL_ABOUT_US</li>
+        <li data-src="mp3/Talk_Talk_Such_A_Shame.mp3">Talk_Talk_Such_A_Shame</li>
+        <li data-src="mp3/TATU_all_the_things_she_said.mp3">TATU_all_the_things_she_said</li>
+        <li data-src="mp3/Telephone_Cendrillon.mp3">Telephone_Cendrillon</li>
+        <li data-src="mp3/Telephone_Dure_Limite.mp3">Telephone_Dure_Limite</li>
+        <li data-src="mp3/Telephone_La_bombe_humaine.mp3">Telephone_La_bombe_humaine</li>
+        <li data-src="mp3/Telephone_New_york_avec_toi.mp3">Telephone_New_york_avec_toi</li>
+        <li data-src="mp3/The_Beatles_A_Hard_Day_s_Night.mp3">The_Beatles_A_Hard_Day_s_Night</li>
+        <li data-src="mp3/The_Beatles_Can_t_Buy_Me_Love.mp3">The_Beatles_Can_t_Buy_Me_Love</li>
+        <li data-src="mp3/The_Beatles_Come_Together.mp3">The_Beatles_Come_Together</li>
+        <li data-src="mp3/The_Beatles_I_Should_Have_Known_Better.mp3">The_Beatles_I_Should_Have_Known_Better</li>
+        <li data-src="mp3/The_best_hits_of_90_s_02._Jam_Spoon_ft._Plavka_Right_in_the_night.mp3">The_best_hits_of_90_s_02._Jam_Spoon_ft._Plavka_Right_in_the_night</li>
+        <li data-src="mp3/The_best_hits_of_90_s_06._Ice_MC_It_s_a_rainy_day.mp3">The_best_hits_of_90_s_06._Ice_MC_It_s_a_rainy_day</li>
+        <li data-src="mp3/The_best_hits_of_90_s_20._Snap_Rhithm_is_a_dancer.mp3">The_best_hits_of_90_s_20._Snap_Rhithm_is_a_dancer</li>
+        <li data-src="mp3/The_Communards_Don_t_Leave_Me_This_Way.mp3">The_Communards_Don_t_Leave_Me_This_Way</li>
+        <li data-src="mp3/The_Persuaders_TV_Series_(1971).mp3">The_Persuaders_TV_Series_(1971)</li>
+        <li data-src="mp3/The_Pointer_Sisters_I_m_So_Excited.mp3">The_Pointer_Sisters_I_m_So_Excited</li>
+        <li data-src="mp3/The_Police_Can_t_Stand_Losing_You.mp3">The_Police_Can_t_Stand_Losing_You</li>
+        <li data-src="mp3/The_Police_Don_t_Stand_So_Close_To_Me.mp3">The_Police_Don_t_Stand_So_Close_To_Me</li>
+        <li data-src="mp3/The_Police_Every_Little_Thing_She_Does_Is_Magic.mp3">The_Police_Every_Little_Thing_She_Does_Is_Magic</li>
+        <li data-src="mp3/The_Police_Hole_In_My_Life.mp3">The_Police_Hole_In_My_Life</li>
+        <li data-src="mp3/The_Police_Roxanne.mp3">The_Police_Roxanne</li>
+        <li data-src="mp3/The_Police_So_Lonely.mp3">The_Police_So_Lonely</li>
+        <li data-src="mp3/The_Police_Walking_On_The_Moon.mp3">The_Police_Walking_On_The_Moon</li>
+        <li data-src="mp3/The_Pussycat_Dolls_Tainted_Love_Where_Did_Our_L.mp3">The_Pussycat_Dolls_Tainted_Love_Where_Did_Our_L</li>
+        <li data-src="mp3/The_Ronettes_Be_My_Baby.mp3">The_Ronettes_Be_My_Baby</li>
+        <li data-src="mp3/The_Weather_Girls_It_s_Raining_Men.mp3">The_Weather_Girls_It_s_Raining_Men</li>
+        <li data-src="mp3/Tina_Arena_Aller_Plus_Haut.mp3">Tina_Arena_Aller_Plus_Haut</li>
+        <li data-src="mp3/Tina_Charles_I_love_to_love.mp3">Tina_Charles_I_love_to_love</li>
+        <li data-src="mp3/trans_siberian_orchestra.mp3">trans_siberian_orchestra</li>
+        <li data-src="mp3/Trust_Au_Nom_De_La_Race.mp3">Trust_Au_Nom_De_La_Race</li>
+        <li data-src="mp3/Trust_Fatalite.mp3">Trust_Fatalite</li>
+        <li data-src="mp3/Trust_Instinct_de_Mort.mp3">Trust_Instinct_de_Mort</li>
+        <li data-src="mp3/Trust_Le_Mitard.mp3">Trust_Le_Mitard</li>
+        <li data-src="mp3/Trust_Les_Sectes.mp3">Trust_Les_Sectes</li>
+        <li data-src="mp3/Trust_Monsieur_Comedie.mp3">Trust_Monsieur_Comedie</li>
+        <li data-src="mp3/Trust_Passe.mp3">Trust_Passe</li>
+        <li data-src="mp3/Trust_Saumur.mp3">Trust_Saumur</li>
+        <li data-src="mp3/Trust_Sors_Tes_Griffes.mp3">Trust_Sors_Tes_Griffes</li>
+        <li data-src="mp3/Two_Steps_From_Hell.mp3">Two_Steps_From_Hell</li>
+        <li data-src="mp3/U2_1.mp3">       U2_1       </li>
+        <li data-src="mp3/Umberto_Tozz_TU.mp3">Umberto_Tozz_TU</li>
+        <li data-src="mp3/umberto_tozzi_et_cerena_.mp3">umberto_tozzi_et_cerena_</li>
+        <li data-src="mp3/Umberto_Tozzi_Gloria.mp3">Umberto_Tozzi_Gloria</li>
+        <li data-src="mp3/Unstoppable.mp3">Unstoppable</li>
+        <li data-src="mp3/Urge_Overkill_Girl_You_ll_Be_a_Woman_Soon.mp3">Urge_Overkill_Girl_You_ll_Be_a_Woman_Soon</li>
+        <li data-src="mp3/Van_Halen_Track09.mp3">Van_Halen_Track09</li>
+        <li data-src="mp3/Vangelis_Conquest_Of_Paradise.mp3">Vangelis_Conquest_Of_Paradise</li>
+        <li data-src="mp3/Vangelis_Pulstar.mp3">Vangelis_Pulstar</li>
+        <li data-src="mp3/Vangelis_Titles_From_Chariots_Of_Fire.mp3">Vangelis_Titles_From_Chariots_Of_Fire</li>
+        <li data-src="mp3/What_You_re_Proposing.mp3">What_You_re_Proposing</li>
+        <li data-src="mp3/You_ve_Got_Another_Thing_Comin.mp3">You_ve_Got_Another_Thing_Comin</li>
+        <li data-src="mp3/Zaz_Je_Veux.mp3">Zaz_Je_Veux</li>
+        <li data-src="mp3/Zazie_et_Axel_Bauer_je_n_attends_pas_de_toi.mp3">Zazie_et_Axel_Bauer_je_n_attends_pas_de_toi</li>
+        <li data-src="mp3/Zazie_Je_Suis_Un_Homme.mp3">Zazie_Je_Suis_Un_Homme</li>
+        <li data-src="mp3/Zhavia_2Pac_Mike_Shinoda_Hustle_Flow.mp3">Zhavia_2Pac_Mike_Shinoda_Hustle_Flow</li>
+        
+        
+        
+        
+
+    </ul>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function() {
+
+            var audioPlayer = document.getElementById('audioPlayer');
+
+            var playlist = document.getElementById('playlist');
+
+            var tracks = playlist.getElementsByTagName('li');
+
+            var currentTrack = 0;
+
+
+
+            function loadTrack(index) {
+
+                var track = tracks[index];
+
+                audioPlayer.src = track.getAttribute('data-src');
+
+                audioPlayer.play();
+
+                updatePlaylist(index);
+
+            }
+
+
+
+            function updatePlaylist(index) {
+
+                for (var i = 0; i < tracks.length; i++) {
+
+                    tracks[i].classList.remove('current-song');
+
+                }
+
+                tracks[index].classList.add('current-song');
+
+            }
+
+
+
+            for (var i = 0; i < tracks.length; i++) {
+
+                tracks[i].addEventListener('click', function() {
+
+                    currentTrack = Array.prototype.indexOf.call(tracks, this);
+
+                    loadTrack(currentTrack);
+
+                });
+
+            }
+
+
+
+            audioPlayer.addEventListener('ended', function() {
+
+                currentTrack++;
+
+                if (currentTrack >= tracks.length) {
+
+                    currentTrack = 0;
+
+                }
+
+                loadTrack(currentTrack);
+
+            });
+
+
+
+            loadTrack(currentTrack);
+
+        });
+
+    </script>
+
+    
+
+<!-- Lecture aleatoire de fond de pages -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+const images = [
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/01fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/02fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/03fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/04fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/05fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/06fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/07fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/08fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/09fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/10fond.jpg")',
+
+];
+function changeBackground() {
+const randomIndex = Math.floor(Math.random() * images.length);
+document.body.style.backgroundImage = images[randomIndex];
+}
+changeBackground(); // Changer l'image de fond au chargement
+setInterval(changeBackground, 3000); // Changer l'image de fond toutes les 15 secondes
+});
+</script>
+ 
+</body>
+</html>
+
